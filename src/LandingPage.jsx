@@ -169,7 +169,7 @@ html,body,#root{background:var(--bg);}
 @keyframes rise{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
 .lp .hero h1{font-size:clamp(32px,4.1vw,52px);line-height:1.1;color:var(--on-navy);letter-spacing:-.02em;margin-bottom:24px;}
 .hero h1 em{font-style:normal;color:var(--gold);}
-.lp .hero-sub{font-size:19px;line-height:30px;color:var(--on-navy-2);max-width:36rem;margin-bottom:32px;text-align:left;}
+.lp .hero-sub{font-size:19px;line-height:30px;color:var(--on-navy-2);max-width:36rem;margin-bottom:32px;text-align:left;hyphens:manual;}
 .hero-facts{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;white-space:nowrap;margin-top:48px;padding-top:24px;
   border-top:1px solid rgba(243,239,231,.12);font-size:14px;color:var(--on-navy-3);}
 .hero-foto img{display:block;width:100%;max-width:400px;aspect-ratio:4/5;object-fit:cover;object-position:center 10%;border-radius:12px;margin-left:auto;}
