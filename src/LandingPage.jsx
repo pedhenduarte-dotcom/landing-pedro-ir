@@ -12,9 +12,10 @@ import React, { useState } from "react";
   window.gtag = gtag;
   gtag("js", new Date());
   gtag("config", "G-1EJXXHN26R");
+  gtag("config", "AW-18096652450"); // Google Ads (antes ficava em script inline no index.html)
 })();
 
-const WA_NUM  = "556791966103";
+const WA_NUM  = "5567998960406";
 const WA_BASE = `https://wa.me/${WA_NUM}`;
 const WA_MSG  = encodeURIComponent("Olá, Dr. Pedro. Gostaria de solicitar a Análise de Viabilidade do meu caso de isenção de IR por doença grave.");
 const WA_LINK = `${WA_BASE}?text=${WA_MSG}`;
